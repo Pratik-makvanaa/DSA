@@ -4,6 +4,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 ## Divide and Conquer
 |  |
 | ------- |
+| [0053-maximum-subarray](https://github.com/Pratik-makvanaa/DSA/tree/master/0053-maximum-subarray) |
 | [0169-majority-element](https://github.com/Pratik-makvanaa/DSA/tree/master/0169-majority-element) |
 | [0191-number-of-1-bits](https://github.com/Pratik-makvanaa/DSA/tree/master/0191-number-of-1-bits) |
 ## Bit Manipulation
@@ -30,6 +31,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0022-generate-parentheses](https://github.com/Pratik-makvanaa/DSA/tree/master/0022-generate-parentheses) |
+| [0053-maximum-subarray](https://github.com/Pratik-makvanaa/DSA/tree/master/0053-maximum-subarray) |
 | [0070-climbing-stairs](https://github.com/Pratik-makvanaa/DSA/tree/master/0070-climbing-stairs) |
 | [0091-decode-ways](https://github.com/Pratik-makvanaa/DSA/tree/master/0091-decode-ways) |
 | [0115-distinct-subsequences](https://github.com/Pratik-makvanaa/DSA/tree/master/0115-distinct-subsequences) |
@@ -69,6 +71,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0039-combination-sum](https://github.com/Pratik-makvanaa/DSA/tree/master/0039-combination-sum) |
 | [0040-combination-sum-ii](https://github.com/Pratik-makvanaa/DSA/tree/master/0040-combination-sum-ii) |
 | [0051-n-queens](https://github.com/Pratik-makvanaa/DSA/tree/master/0051-n-queens) |
+| [0053-maximum-subarray](https://github.com/Pratik-makvanaa/DSA/tree/master/0053-maximum-subarray) |
 | [0078-subsets](https://github.com/Pratik-makvanaa/DSA/tree/master/0078-subsets) |
 | [0079-word-search](https://github.com/Pratik-makvanaa/DSA/tree/master/0079-word-search) |
 | [0090-subsets-ii](https://github.com/Pratik-makvanaa/DSA/tree/master/0090-subsets-ii) |
