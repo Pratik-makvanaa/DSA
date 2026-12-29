@@ -83,6 +83,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0198-house-robber](https://github.com/Pratik-makvanaa/DSA/tree/master/0198-house-robber) |
 | [0200-number-of-islands](https://github.com/Pratik-makvanaa/DSA/tree/master/0200-number-of-islands) |
 | [0216-combination-sum-iii](https://github.com/Pratik-makvanaa/DSA/tree/master/0216-combination-sum-iii) |
+| [0229-majority-element-ii](https://github.com/Pratik-makvanaa/DSA/tree/master/0229-majority-element-ii) |
 | [0416-partition-equal-subset-sum](https://github.com/Pratik-makvanaa/DSA/tree/master/0416-partition-equal-subset-sum) |
 | [0485-max-consecutive-ones](https://github.com/Pratik-makvanaa/DSA/tree/master/0485-max-consecutive-ones) |
 | [0746-min-cost-climbing-stairs](https://github.com/Pratik-makvanaa/DSA/tree/master/0746-min-cost-climbing-stairs) |
@@ -103,6 +104,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0017-letter-combinations-of-a-phone-number](https://github.com/Pratik-makvanaa/DSA/tree/master/0017-letter-combinations-of-a-phone-number) |
 | [0037-sudoku-solver](https://github.com/Pratik-makvanaa/DSA/tree/master/0037-sudoku-solver) |
 | [0169-majority-element](https://github.com/Pratik-makvanaa/DSA/tree/master/0169-majority-element) |
+| [0229-majority-element-ii](https://github.com/Pratik-makvanaa/DSA/tree/master/0229-majority-element-ii) |
 | [0387-first-unique-character-in-a-string](https://github.com/Pratik-makvanaa/DSA/tree/master/0387-first-unique-character-in-a-string) |
 | [2996-smallest-missing-integer-greater-than-sequential-prefix-sum](https://github.com/Pratik-makvanaa/DSA/tree/master/2996-smallest-missing-integer-greater-than-sequential-prefix-sum) |
 | [3471-find-the-largest-almost-missing-integer](https://github.com/Pratik-makvanaa/DSA/tree/master/3471-find-the-largest-almost-missing-integer) |
@@ -116,6 +118,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | ------- |
 | [0016-3sum-closest](https://github.com/Pratik-makvanaa/DSA/tree/master/0016-3sum-closest) |
 | [0169-majority-element](https://github.com/Pratik-makvanaa/DSA/tree/master/0169-majority-element) |
+| [0229-majority-element-ii](https://github.com/Pratik-makvanaa/DSA/tree/master/0229-majority-element-ii) |
 | [2996-smallest-missing-integer-greater-than-sequential-prefix-sum](https://github.com/Pratik-makvanaa/DSA/tree/master/2996-smallest-missing-integer-greater-than-sequential-prefix-sum) |
 ## Linked List
 |  |
@@ -206,11 +209,13 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0169-majority-element](https://github.com/Pratik-makvanaa/DSA/tree/master/0169-majority-element) |
+| [0229-majority-element-ii](https://github.com/Pratik-makvanaa/DSA/tree/master/0229-majority-element-ii) |
 | [0387-first-unique-character-in-a-string](https://github.com/Pratik-makvanaa/DSA/tree/master/0387-first-unique-character-in-a-string) |
 ## Boyer–Moore Majority Vote Algorithm
 |  |
 | ------- |
 | [0169-majority-element](https://github.com/Pratik-makvanaa/DSA/tree/master/0169-majority-element) |
+| [0229-majority-element-ii](https://github.com/Pratik-makvanaa/DSA/tree/master/0229-majority-element-ii) |
 ## Simulation
 |  |
 | ------- |
